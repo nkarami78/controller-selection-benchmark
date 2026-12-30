@@ -1,0 +1,35 @@
+Nominal case (J0, b0, Tc0, T_L = 0.50 N m):
+  PID      IAE_track=   1.78  IAE_dist=   1.12  e_peak=  6.18 mrad  TV(u)=   52.7  e_end= 0.03  sat= 0.0%  t_upd=    6.2 us
+  LQR-I    IAE_track=   1.59  IAE_dist=   1.07  e_peak=  6.32 mrad  TV(u)=   45.6  e_end= 0.04  sat= 0.0%  t_upd=    9.6 us
+  MPC      IAE_track=   1.59  IAE_dist=   1.07  e_peak=  6.32 mrad  TV(u)=   45.6  e_end= 0.04  sat= 0.0%  t_upd=  216.3 us
+  SMC      IAE_track=   1.06  IAE_dist=   0.09  e_peak=  0.65 mrad  TV(u)=  574.9  e_end= 0.04  sat= 2.1%  t_upd=   11.6 us
+  ADRC     IAE_track=   1.22  IAE_dist=   1.02  e_peak=  6.63 mrad  TV(u)=   27.8  e_end= 0.03  sat= 0.0%  t_upd=   10.4 us
+  DOB-PID  IAE_track=   1.60  IAE_dist=   0.33  e_peak=  2.69 mrad  TV(u)=   68.8  e_end= 0.03  sat= 0.0%  t_upd=   16.5 us
+  Fuzzy    IAE_track=   1.50  IAE_dist=   0.82  e_peak=  3.88 mrad  TV(u)=   99.8  e_end= 0.03  sat= 0.0%  t_upd=   12.9 us
+
+Monte Carlo (100 plants: J x[0.7,1.4], b x[0.5,2], Tc x[0.5,2], T_L in [0.3,0.7] N m):
+  PID      IAE_total median=   2.96  P95=   3.96  e_peak P95=  8.61  TV median=   46.9  failures=0
+  LQR-I    IAE_total median=   2.75  P95=   3.66  e_peak P95=  9.13  TV median=   41.5  failures=0
+  MPC      IAE_total median=   2.75  P95=   3.66  e_peak P95=  9.13  TV median=   41.5  failures=0
+  SMC      IAE_total median=   1.16  P95=   1.23  e_peak P95=  0.87  TV median=  580.0  failures=0
+  ADRC     IAE_total median=   2.71  P95=   3.63  e_peak P95=  9.51  TV median=   26.5  failures=0
+  DOB-PID  IAE_total median=   2.01  P95=   2.44  e_peak P95=  3.97  TV median=   64.4  failures=0
+  Fuzzy    IAE_total median=   2.34  P95=   2.80  e_peak P95=  5.09  TV median=   94.5  failures=0
+
+Scenario B (u_max=0.60, noise=0.0 mrad):
+  PID      IAE_track=  17.90  IAE_dist=   1.28  e_peak=  6.25  TV=   41.0  HF=0.040  sat=18.2%
+  LQR-I    IAE_track=  19.79  IAE_dist=   1.30  e_peak=  6.64  TV=   36.6  HF=0.038  sat=19.4%
+  MPC      IAE_track=  17.19  IAE_dist=   1.30  e_peak=  6.67  TV=   36.7  HF=0.041  sat=19.1%
+  SMC      IAE_track=  16.24  IAE_dist=   0.47  e_peak=  1.00  TV=  292.6  HF=0.296  sat=64.6%
+  ADRC     IAE_track=  16.30  IAE_dist=   1.12  e_peak=  6.61  TV=   25.3  HF=0.036  sat=16.1%
+  DOB-PID  IAE_track=  21.42  IAE_dist=   0.41  e_peak=  2.79  TV=   46.0  HF=0.048  sat=17.7%
+  Fuzzy    IAE_track=  14.86  IAE_dist=   0.91  e_peak=  3.89  TV=   77.3  HF=0.067  sat=18.4%
+
+Scenario C (u_max=1.20, noise=0.3 mrad):
+  PID      IAE_track=   1.78  IAE_dist=   1.10  e_peak=  6.22  TV=  257.3  HF=0.112  sat= 0.0%
+  LQR-I    IAE_track=   1.58  IAE_dist=   1.06  e_peak=  6.41  TV=  228.6  HF=0.099  sat= 0.0%
+  MPC      IAE_track=   1.58  IAE_dist=   1.06  e_peak=  6.41  TV=  228.6  HF=0.099  sat= 0.0%
+  SMC      IAE_track=   1.13  IAE_dist=   0.24  e_peak=  1.05  TV= 1345.7  HF=0.672  sat= 4.2%
+  ADRC     IAE_track=   1.23  IAE_dist=   1.03  e_peak=  6.65  TV=  118.4  HF=0.073  sat= 0.0%
+  DOB-PID  IAE_track=   1.60  IAE_dist=   0.33  e_peak=  2.56  TV=  290.2  HF=0.128  sat= 0.0%
+  Fuzzy    IAE_track=   1.51  IAE_dist=   0.80  e_peak=  3.96  TV=  407.3  HF=0.179  sat= 0.1%

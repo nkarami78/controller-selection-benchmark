@@ -1,0 +1,34 @@
+M1 & On-Off {\tiny(relay, hysteresis band)} & \ref{sec:pid} & A/D & 1 & No & Low & 1 & 1 & 1 & 2 & 1 & 2 & 1 & 1 \\
+M2 & PID family {\tiny(P, PI, PD, PID; filtered $D$, 2-DoF)} & \ref{sec:pid} & A/D & 1 & No & Low--Mod. & 1 & 2 & 2 & 1 & 2 & 1 & 1 & 3 \\
+M3 & Lead--lag compensation {\tiny(lead, lag, lead--lag)} & \ref{sec:leadlag} & A/D & 2 & Partial & Mod. & 2 & 2 & 1 & 1 & 2 & 1 & 1 & 3 \\
+M4 & Proportional-resonant (PR) {\tiny(single/multi-resonant)} & \ref{sec:pr} & A/D & 2 & Partial & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M5 & Feedforward {\tiny(static, dynamic)} & \ref{sec:ffcascade} & A/D & 2 & Yes & Mod.--High & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M6 & Cascade {\tiny(two-/multi-level)} & \ref{sec:ffcascade} & A/D & 2 & Partial & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M7 & Ratio {\tiny(flow/feed ratio)} & \ref{sec:ffcascade} & A/D & 2 & No & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M8 & Smith predictor {\tiny(filtered, modified)} & \ref{sec:smith} & A/D & 2 & Yes & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M9 & IMC {\tiny(IMC-PID)} & \ref{sec:smith} & A/D & 2 & Partial & Mod.--High & 2 & 2 & 1 & 1 & 2 & 1 & 1 & 3 \\
+M10 & State feedback by pole placement {\tiny(Ackermann, tracking gain $N$)} & \ref{sec:statefb} & D & 3 & Yes & Low--Mod. & 3 & 2 & 3 & 1 & 1 & 1 & 2 & 3 \\
+M11 & LQR {\tiny(servo LQR with integral)} & \ref{sec:lqr} & D & 3 & Yes & Mod. & 3 & 3 & 3 & 1 & 2 & 1 & 2 & 3 \\
+M12 & LQG {\tiny(LQR + Kalman filter)} & \ref{sec:lqr} & D & 4 & Yes & Mod. & 3 & 3 & 3 & 1 & 1 & 1 & 2 & 3 \\
+M13 & MPC {\tiny(linear, incremental)} & \ref{sec:mpc} & D & 3 & Yes & High & 3 & 3 & 3 & 2 & 2 & 3 & 2 & 3 \\
+M14 & $H_\infty$ control {\tiny(mixed sensitivity, loop shaping)} & \ref{sec:hinf} & D & 4 & Partial & Very high & 2 & 2 & 3 & 1 & 3 & 1 & 2 & 3 \\
+M15 & $\mu$-synthesis {\tiny(D--K iteration)} & \ref{sec:hinf} & D & 4 & Partial & Very high & 2 & 3 & 3 & 1 & 3 & 1 & 2 & 3 \\
+M16 & QFT {\tiny(SISO, 2-DoF)} & \ref{sec:qft} & D & 4 & Partial & High & 2 & 2 & 1 & 2 & 3 & 1 & 1 & 3 \\
+M17 & Disturbance-observer-based control (DOB) {\tiny($Q$-filter DOB)} & \ref{sec:dob} & A/D & 2 & Partial & High & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M18 & ADRC {\tiny(linear ADRC, ESO)} & \ref{sec:dob} & D & 2 & No & High & 1 & 2 & 2 & 2 & 3 & 1 & 1 & 2 \\
+M19 & MRAC {\tiny(Lyapunov, MIT rule)} & \ref{sec:mrac} & D & 3 & Partial & High & 2 & 2 & 2 & 2 & 2 & 1 & 2 & 2 \\
+M20 & Self-tuning regulator {\tiny(indirect (RLS))} & \ref{sec:mrac} & D & 3 & Partial & Mod.--High & 2 & 2 & 1 & 2 & 2 & 1 & 2 & 2 \\
+M21 & Gain scheduling / LPV {\tiny(classical, polytopic LPV)} & \ref{sec:lpv} & D & 2 & Partial & Mod. & 2 & 2 & 3 & 2 & 2 & 1 & 2 & 3 \\
+M22 & Iterative learning control (ILC) {\tiny(P-type, $Q$-filtered)} & \ref{sec:ilc} & D & 2 & Partial & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M23 & Repetitive control (RC) {\tiny(plug-in RC)} & \ref{sec:ilc} & D & 3 & Partial & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+M24 & Sliding mode control {\tiny(boundary layer)} & \ref{sec:smc} & D & 3 & Partial & Very high & 2 & 2 & 2 & 3 & 3 & 1 & 1 & 1 \\
+M25 & Backstepping {\tiny(integrator, adaptive)} & \ref{sec:backstepping} & D & 4 & Yes & High & 3 & 2 & 2 & 3 & 2 & 1 & 2 & 2 \\
+M26 & Feedback linearization {\tiny(input--output, input--state)} & \ref{sec:fbl} & D & 3 & Yes & Mod. & 3 & 3 & 3 & 3 & 1 & 1 & 2 & 2 \\
+M27 & Lyapunov (CLF) design {\tiny(Sontag formula, CLF-QP)} & \ref{sec:lyapunov} & D & 3 & Yes & High & 3 & 2 & 2 & 3 & 2 & 2 & 2 & 2 \\
+M28 & Fuzzy logic control {\tiny(Mamdani, Takagi--Sugeno/PDC)} & \ref{sec:fuzzy} & D & 2 & No & Mod. & 1 & 2 & 2 & 3 & 2 & 1 & 1 & 3 \\
+M29 & Neural network control {\tiny(inverse, NARMA-L2, adaptive)} & \ref{sec:ann} & D & 3 & No & Data-dep. & 1 & 2 & 3 & 3 & 2 & 1 & 2 & 2 \\
+M30 & ANFIS {\tiny(first-order TSK)} & \ref{sec:anfis} & D & 3 & No & Data-dep. & 1 & 2 & 2 & 3 & 2 & 1 & 2 & 2 \\
+M31 & Reinforcement learning {\tiny(Q-learning, DQN, PPO)} & \ref{sec:rl} & D & 4 & No & Data-dep. & 1 & 3 & 3 & 3 & 2 & 1 & 3 & 1 \\
+\midrule
+E1 & Luenberger observer {\tiny(full/reduced order)} & \ref{sec:statefb} & D & 3 & Yes & Mod. & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
+E2 & Kalman filter {\tiny(discrete, steady-state)} & \ref{sec:statefb} & D & 3 & Yes & High & \multicolumn{8}{c}{\textit{Stage~1 augmentation}} \\
